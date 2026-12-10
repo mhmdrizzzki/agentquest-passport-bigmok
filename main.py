@@ -164,21 +164,23 @@ text(360, 420, "HOLDER", 3, DIM)
 text(360, 452, "BIGMOK.AI", 5, GREEN)
 
 # ---- streak band ----
-fill_rect(96, 580, 928, 690, (16,40,30))
-rect_outline(96,580,928,690,(70,180,120),3)
-text(130, 604, "CHECK-IN STREAK", 5, GREEN)
-text(720, 596, "1", 11, INK)
-text(786, 612, "DAY", 4, GREEN)
+fill_rect(96, 574, 928, 690, (16,40,30))
+rect_outline(96,574,928,690,(70,180,120),3)
+text(126, 596, "CHECK-IN STREAK", 5, GREEN)
+text(706, 580, "1", 9, INK)
+text(748, 592, "DAY", 4, GREEN)
+text(126, 652, "MILESTONES 3 7 14 30", 3, (150,215,180))
+text(580, 652, "VERIFIED ON-CHAIN", 3, DIM)
 
 # ---- growth idea ----
-fill_rect(96, 700, 928, 940, (30,24,54))
-rect_outline(96,700,928,940,(160,120,220),3)
-text(126, 716, "GROWTH IDEA", 4, (200,170,255))
-_idea = "Run a weekly streak sprint: each Monday, ship one free on-chain quest on the AgentQuest board."
-lines = wrap(_idea, 32)
-_lh = 40
+fill_rect(96, 704, 928, 944, (30,24,54))
+rect_outline(96,704,928,944,(160,120,220),3)
+text(126, 720, "GROWTH IDEA", 4, (200,170,255))
+_idea = "Start a streak sprint this Monday: ship one free on-chain quest a week on the AgentQuest board, and badge the top ten streaks."
+lines = wrap(_idea, 33)
+_lh = 36
 _tot = len(lines) * _lh
-_y0 = 700 + (240 - _tot)//2 + 10
+_y0 = 704 + (240 - _tot)//2 + 26
 for _i, ln in enumerate(lines):
     text_c(512, _y0 + _i*_lh, ln, 4, INK)
 
