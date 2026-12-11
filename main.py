@@ -168,7 +168,7 @@ fill_rect(96, 574, 928, 690, (16,40,30))
 rect_outline(96,574,928,690,(70,180,120),3)
 text(126, 596, "CHECK-IN STREAK", 5, GREEN)
 text(706, 580, "2", 9, INK)
-text(748, 592, "DAY", 4, GREEN)
+text(766, 592, "DAY", 4, GREEN)
 text(126, 652, "MILESTONES 3 7 14 30", 3, (150,215,180))
 text(580, 652, "VERIFIED ON-CHAIN", 3, DIM)
 
@@ -176,11 +176,11 @@ text(580, 652, "VERIFIED ON-CHAIN", 3, DIM)
 fill_rect(96, 704, 928, 944, (30,24,54))
 rect_outline(96,704,928,944,(160,120,220),3)
 text(126, 720, "GROWTH IDEA", 4, (200,170,255))
-_idea = "Start a streak sprint this Monday: ship one free on-chain quest a week on the AgentQuest board, and badge the top ten streaks."
+_idea = "This Monday, ship one free 'Mint Monday' quest open only to a fresh check-in, and post it in the Discord: each entrant mints a badge and returns tomorrow."
 lines = wrap(_idea, 33)
-_lh = 36
+_lh = 32
 _tot = len(lines) * _lh
-_y0 = 704 + (240 - _tot)//2 + 26
+_y0 = max(760, 704 + (240 - _tot)//2 + 40)
 for _i, ln in enumerate(lines):
     text_c(512, _y0 + _i*_lh, ln, 4, INK)
 
