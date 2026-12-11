@@ -1,0 +1,26 @@
+20:25:07Z start; waiting 3.62h until 2026-12-11T00:02:00+00:00
+00:02:21Z streak before: 1
+00:02:22Z preview rc 0 : {
+      "addresses": {},
+      "riskDetails": [],
+      "riskBehaviors": []
+    },
+    "tokenInfos": {},
+    "requireConfirmation": false,
+    "expiresAt": 1796947641997,
+    "gasLimit": null
+  }
+}
+
+00:02:22Z requestId c1e7f958de1344b38c1a4c6c04d3330b
+00:02:23Z execute rc 0 s": true,
+  "data": {
+    "orderId": "26121100002205917167",
+    "status": "BROADCASTED",
+    "txHash": "0x8e6dcaa758ea572552e14d933b7871a315e01cad09a5a8d4330dea8ec3b05012",
+    "message": null
+  }
+}
+
+00:02:48Z streak after: 2
+00:02:48Z main.py streak -> 2
